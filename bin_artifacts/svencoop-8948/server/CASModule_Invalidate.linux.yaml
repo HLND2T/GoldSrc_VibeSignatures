@@ -1,0 +1,8 @@
+func_name: CASModule_Invalidate
+func_va: '0x1d5388'
+func_rva: '0x1d5388'
+func_size: '0x120'
+vtable_name: CASModule
+vfunc_offset: '0x8'
+vfunc_index: 2
+vfunc_sig: 55 89 E5 57 56 53 83 EC ?? E8 ?? ?? ?? ?? 81 C7 ?? ?? ?? ?? 8B 75 ?? 80 7E ?? ?? 75 ?? 8D 65 ?? 5B 5E 5F 5D C3
